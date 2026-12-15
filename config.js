@@ -1,7 +1,7 @@
 window.portalConfig = {
-    "site_name": "我的入口",
-    "tagline": "自己的網路起點",
-    "description": "一個可以自己架設的入口網站。",
+    "site_name": "ironoSTART",
+    "tagline": "Your Own Internet Starting Point",
+    "description": "The Peak Startpage",
     "theme_color": "#3b82f6",
     "feature_links": {
         "left": {
@@ -16,48 +16,48 @@ window.portalConfig = {
     "nav_links": [
         {
             "name": "Email",
-            "url": "https://mail.google.com"
+            "url": "https://app.astermail.org/"
         },
         {
-            "name": "Mosir",
-            "url": "https://beta.mosir.app/"
+            "name": "Friendica",
+            "url": "https://friendica.world/network"
         },
         {
-            "name": "Facebook",
-            "url": "https://facebook.com"
+            "name": "Diaspora*",
+            "url": "https://diasporasocial.net/"
         },
         {
-            "name": "Instagram",
-            "url": "https://instagram.com"
+            "name": "Pixelfed",
+            "url": "https://pxlmo.com/register"
         },
         {
-            "name": "X",
-            "url": "https://x.com"
+            "name": "Mastodon",
+            "url": "https://mastodon.social/"
         },
         {
-            "name": "Threads",
-            "url": "https://threads.net"
+            "name": "Pleroma",
+            "url": "https://pleroma.social/"
         },
         {
             "name": "Bluesky",
             "url": "https://bsky.app"
         },
         {
-            "name": "YouTube",
-            "url": "https://youtube.com"
+            "name": "PeerTube",
+            "url": "https://joinpeertube.org/"
         },
         {
-            "name": "Twitch",
-            "url": "https://twitch.tv"
+            "name": "Owncast",
+            "url": "https://owncast.online/"
         },
         {
-            "name": "Discord",
-            "url": "https://discord.com"
+            "name": "Fluxer",
+            "url": "https://fluxer.com/"
         }
     ],
     "categories_primary": [
         [
-            "社群",
+            "SOCIAL",
             [
                 [
                     "Facebook",
@@ -90,7 +90,7 @@ window.portalConfig = {
             ]
         ],
         [
-            "新聞",
+            "NEWS",
             [
                 [
                     "中央社",
@@ -119,7 +119,7 @@ window.portalConfig = {
             ]
         ],
         [
-            "影視",
+            "FILMS",
             [
                 [
                     "Netflix",
@@ -176,7 +176,7 @@ window.portalConfig = {
             ]
         ],
         [
-            "遊戲",
+            "GAMING",
             [
                 [
                     "巴哈",
@@ -205,7 +205,7 @@ window.portalConfig = {
             ]
         ],
         [
-            "音樂",
+            "MUSIC",
             [
                 [
                     "Spotify",
@@ -232,7 +232,7 @@ window.portalConfig = {
     ],
     "categories_secondary": [
         [
-            "繪畫",
+            "ART",
             "var(--color-1)",
             [
                 [
@@ -250,7 +250,7 @@ window.portalConfig = {
             ]
         ],
         [
-            "寫作",
+            "WRITING",
             "var(--color-2)",
             [
                 [
@@ -304,7 +304,7 @@ window.portalConfig = {
             ]
         ],
         [
-            "購物",
+            "SHOP",
             "var(--color-3)",
             [
                 [
@@ -362,7 +362,7 @@ window.portalConfig = {
             ]
         ],
         [
-            "海外",
+            "ABROAD",
             "var(--color-4)",
             [
                 [
@@ -392,7 +392,7 @@ window.portalConfig = {
             ]
         ],
         [
-            "書店",
+            "BOOKS",
             "var(--color-5)",
             [
                 [
@@ -454,7 +454,7 @@ window.portalConfig = {
             ]
         ],
         [
-            "交通",
+            "TRANSP",
             "var(--color-6)",
             [
                 [
@@ -506,7 +506,7 @@ window.portalConfig = {
             ]
         ],
         [
-            "旅遊",
+            "TRAVEL",
             "var(--color-7)",
             [
                 [
@@ -542,7 +542,7 @@ window.portalConfig = {
     ],
     "tools": [
         [
-            "地圖",
+            "MAPS",
             [
                 [
                     "Google",
@@ -559,24 +559,16 @@ window.portalConfig = {
             ]
         ],
         [
-            "郵局",
+            "EMAILS",
             [
                 [
-                    "中華郵政",
-                    "https://www.post.gov.tw/"
-                ],
-                [
-                    "國內外郵件查詢",
-                    "https://postserv.post.gov.tw/pstmail/main_mail.html"
-                ],
-                [
-                    "地址英譯",
-                    "https://www.post.gov.tw/post/internet/Postal/index.jsp?ID=207"
+                    "Placeholder",
+                    "https://example.com/"
                 ]
             ]
         ],
         [
-            "翻譯",
+            "TRANSLATE",
             [
                 [
                     "Google",
@@ -597,7 +589,7 @@ window.portalConfig = {
             ]
         ],
         [
-            "雲端",
+            "CLOUD",
             [
                 [
                     "Google",

@@ -6,7 +6,7 @@ const defaultLinks = Array.isArray(portal.nav_links)
 const defaultSettings = {
     darkMode: 'default',
     openInNewTab: true,
-    searchEngine: 'google',
+    searchEngine: 'opnxng',
 };
 
 let links = defaultLinks.map(link => ({ ...link }));
@@ -18,11 +18,11 @@ let displayedMonth = new Date().getMonth();
 let displayedYear = new Date().getFullYear();
 
 const searchEngines = {
-    google: 'https://www.google.com/search?q=',
-    bing: 'https://www.bing.com/search?q=',
-    duckduckgo: 'https://duckduckgo.com/?q=',
-    noai: 'https://noai.duckduckgo.com/?ia=web&q=',
-    ecosia: 'https://www.ecosia.org/search?q='
+    opnxng: 'https://opnxng.com/search?q=',
+    fourget: 'https://4get.ca/web?s=',
+    disroot: 'https://search.disroot.org/search?q=',
+    mirnir: 'https://mirnir.com/search?q=',
+    search: 'https://search.tiago.zip/?q='
 };
 
 searchEngine = localStorage.getItem('searchEngine') || defaultSettings.searchEngine;
@@ -837,7 +837,7 @@ function fetchLunarDate(year, month, day) {
     try {
         return solarToLunar(year, month, day);
     } catch (error) {
-        console.error('取得農曆日期時發生錯誤:', error);
+        console.error('An error occurred while retrieving the lunar date:', error);
         return null;
     }
 }
@@ -884,15 +884,15 @@ function createCalendar() {
                     <div class="calendar__lunar" id="lunarDate"></div>
                 </div>
             </div>
-            <div class="calendar__right">
+            <div class="calendar__right">Calendar
                 <div class="calendar__weekrow">
-                    <div class="calendar__cell calendar__cell--head-sun">日</div>
-                    <div class="calendar__cell calendar__cell--head-day">一</div>
-                    <div class="calendar__cell calendar__cell--head-day">二</div>
-                    <div class="calendar__cell calendar__cell--head-day">三</div>
-                    <div class="calendar__cell calendar__cell--head-day">四</div>
-                    <div class="calendar__cell calendar__cell--head-day">五</div>
-                    <div class="calendar__cell calendar__cell--head-sat">六</div>
+                    <div class="calendar__cell calendar__cell--head-sun">S</div>
+                    <div class="calendar__cell calendar__cell--head-day">M</div>
+                    <div class="calendar__cell calendar__cell--head-day">T</div>
+                    <div class="calendar__cell calendar__cell--head-day">W</div>
+                    <div class="calendar__cell calendar__cell--head-day">T</div>
+                    <div class="calendar__cell calendar__cell--head-day">F</div>
+                    <div class="calendar__cell calendar__cell--head-sat">S</div>
                 </div>
                 <div class="calendar__days" id="calendarDays"></div>
             </div>
@@ -943,7 +943,7 @@ function changeMonth(direction) {
         displayedYear = newYear;
         updateCalendar();
     } else {
-        console.log('超出範圍限制:', {
+        console.log('Range limit exceeded:', {
             current: `${currentYear}年${currentMonth + 1}月`,
             target: `${newYear}年${newMonth + 1}月`,
             difference: monthDifference
@@ -1015,7 +1015,7 @@ function createDayElement(day, month, year, isCurrentMonth) {
 async function handleDayClick(event) {
     const [year, month, day] = event.target.getAttribute('data-date').split('-').map(Number);
     const clickedDate = new Date(year, month - 1, day);
-    const currentDay = ['日', '一', '二', '三', '四', '五', '六'][clickedDate.getDay()];
+    const currentDay = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'][clickedDate.getDay()];
 
     document.getElementById('currentDate').textContent = `${month}.${day}`;
     document.getElementById('currentDay').textContent = currentDay;
@@ -1048,7 +1048,7 @@ async function updateCalendar() {
     const todayDate = now.getDate();
     const todayMonth = now.getMonth();
     const todayYear = now.getFullYear();
-    const todayDay = ['日', '一', '二', '三', '四', '五', '六'][now.getDay()];
+    const todayDay = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'][now.getDay()];
 
     updateNavigationButtons();
 
@@ -1063,7 +1063,7 @@ async function updateCalendar() {
     } else {
 
         document.getElementById('currentDate').textContent = `${displayedMonth + 1}.1`;
-        document.getElementById('currentDay').textContent = ['日', '一', '二', '三', '四', '五', '六'][new Date(displayedYear, displayedMonth, 1).getDay()];
+        document.getElementById('currentDay').textContent = ['S', 'M', 'T', 'W', 'T', 'F', 'S'][new Date(displayedYear, displayedMonth, 1).getDay()];
 
         lunarYear = displayedYear;
         lunarMonth = displayedMonth + 1;
